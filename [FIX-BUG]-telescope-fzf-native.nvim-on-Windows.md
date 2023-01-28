@@ -1,1 +1,1 @@
-[CLICK HERE](https://github.com/ysl2/init.lua/wiki/%5BFIX-BUG%5D-telescope-fzf-native.nvim-on-Windows)
+[CLICK HERE](https://github.com/ysl2/nvim/wiki/%5BWindows10%5D-Telescope-fzf-native.nvim)
